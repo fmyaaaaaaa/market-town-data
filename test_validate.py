@@ -58,6 +58,22 @@ class ValidateTest(unittest.TestCase):
         doc['generatedAt'] = '2099-01-01T00:00:00Z'
         self.assertTrue(validate(doc))
 
+    def test_schema_version_bool(self):
+        doc = sample()
+        doc['schemaVersion'] = True
+        self.assertTrue(validate(doc))
+
+    def test_entry_not_object(self):
+        doc = sample()
+        doc['companies']['toyota'] = 'up'
+        self.assertTrue(validate(doc))
+
+    def test_not_newer_than_previous(self):
+        doc = sample()
+        doc['generatedAt'] = '2026-12-01T08:00:00Z'
+        self.assertTrue(validate(doc, previous='2026-12-01T08:00:00Z'))
+        self.assertFalse(validate(doc, previous='2026-11-30T08:00:00Z'))
+
     def test_bad_weather(self):
         doc = sample()
         doc['districts']['monozukuri']['weather'] = 'snow'
