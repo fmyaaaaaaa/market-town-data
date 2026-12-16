@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2000-01-01T00:00:00Z",
+  "districts": {
+    "monozukuri": { "weather": "sunny", "headline": "見本の街です" }
+  },
+  "companies": {
+    "toyota": { "trend": "up", "event": null },
+    "sony": { "trend": "flat", "event": "earnings" },
+    "tel": { "trend": "down", "event": null }
+  },
+  "residents": {
+    "akari": {
+      "lines": [
+        "これは見本の話。本物の今日の話は、つながったら届くよ。",
+        "トヨタの前、にぎわってるでしょ。円安が進むと、海外で稼いだドルを円に直したときに金額がふくらむの。",
+        "だから輸出の多い会社には追い風になりやすいんだ。"
+      ]
+    },
+    "gen": {
+      "lines": [
+        "東京エレクトロンは、半導体をつくる装置の会社でな。",
+        "半導体の景気に左右されやすい。シャッターが半分おりとるだろう?"
+      ]
+    }
+  }
+}
