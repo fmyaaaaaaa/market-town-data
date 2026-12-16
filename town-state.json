@@ -1,26 +1,27 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2000-01-01T00:00:00Z",
+  "generatedAt": "2026-12-16T06:38:53Z",
   "districts": {
-    "monozukuri": { "weather": "sunny", "headline": "見本の街です" }
+    "monozukuri": { "weather": "cloudy", "headline": "終値がまだはっきりしない日" }
   },
   "companies": {
-    "toyota": { "trend": "up", "event": null },
-    "sony": { "trend": "flat", "event": "earnings" },
-    "tel": { "trend": "down", "event": null }
+    "toyota": { "trend": "flat", "event": null },
+    "sony": { "trend": "flat", "event": null },
+    "tel": { "trend": "flat", "event": null }
   },
   "residents": {
     "akari": {
       "lines": [
-        "これは見本の話。本物の今日の話は、つながったら届くよ。",
-        "トヨタの前、にぎわってるでしょ。円安が進むと、海外で稼いだドルを円に直したときに金額がふくらむの。",
-        "だから輸出の多い会社には追い風になりやすいんだ。"
+        "今日は3社とも、終わりの値段をちゃんと確かめられなかったの。",
+        "だから動きはまだはっきりしない、ってことにしておくね。",
+        "確かめられたら、またちゃんと伝えるよ!"
       ]
     },
     "gen": {
       "lines": [
-        "東京エレクトロンは、半導体をつくる装置の会社でな。",
-        "半導体の景気に左右されやすい。シャッターが半分おりとるだろう?"
+        "終値というのは、その日の取引が終わったときの最後の値段のことでな。",
+        "わからん日は、わからんと言うのがいちばん誠実だろう。",
+        "株は長い目で見るもの。一日くらい霧がかかっても慌てることはないでな。"
       ]
     }
   }
